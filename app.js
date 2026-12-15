@@ -2,7 +2,7 @@
 // SkillSwap — Peer Skill Exchange & Time-Credit Platform
 // ============================================================
 // TODO: Replace with your actual Roll Number before deploying:
-const ROLL_NUMBER = "2026CS001";
+const ROLL_NUMBER = "2601030130";
 
 const STORAGE_KEY = "skillswap_state_v1";
 const THEME_KEY = "skillswap_theme_v1";
@@ -18,7 +18,7 @@ function hoursFromNow(hours) {
 function createInitialState() {
   const members = [
     { id: "m1", name: "Aarav Mehta" },
-    { id: "m2", name: "Priya Nair" },
+    { id: "m2", name: "Lalit kumar" },
     { id: "m3", name: "Rohan Verma" },
     { id: "m4", name: "Sneha Kulkarni" },
     { id: "m5", name: "Kabir Das" }
